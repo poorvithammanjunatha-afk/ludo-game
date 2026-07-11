@@ -1,0 +1,7 @@
+{
+  "name": "@ludo/shared",
+  "version": "1.0.0",
+  "description": "Shared constants and types for Online Multiplayer Ludo",
+  "type": "module",
+  "main": "index.js"
+}
