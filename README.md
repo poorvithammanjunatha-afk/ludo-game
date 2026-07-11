@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Online Multiplayer Ludo
 
 A full-stack real-time multiplayer Ludo game built with React, Node.js, MongoDB, and Socket.IO.
@@ -131,3 +132,7 @@ See [docs/API.md](docs/API.md) and [docs/SOCKET_EVENTS.md](docs/SOCKET_EVENTS.md
 ## License
 
 MIT — see [LICENSE](LICENSE).
+=======
+# ludo-game
+online multiplayer ludo game
+>>>>>>> 48d4d3faedc645a1a3a220f4ae734521ed0ca534
